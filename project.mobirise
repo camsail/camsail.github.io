@@ -156,35 +156,6 @@
           "_params": {}
         },
         {
-          "_styles": {
-            "padding-top": "(@paddingTop * 15px)",
-            "padding-bottom": "(@paddingBottom * 15px)",
-            "background-color": "@bgColor",
-            ".mbr-text, blockquote": {
-              "color": "#767676"
-            },
-            ".mbr-text": {
-              "text-align": "center"
-            },
-            ".mbr-text DIV": {
-              "color": "#767676"
-            },
-            ".mbr-text P": {
-              "text-align": "center"
-            }
-          },
-          "_name": "content1",
-          "_customHTML": "<section class=\"mbr-section article content1\">\n    \n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input type=\"color\" title=\"Background Color\" name=\"bgColor\" value=\"#ffffff\">\n    <!-- End block parameters -->\n    </mbr-parameters> \n\n    <div class=\"container\">\n        <div class=\"media-container-row\">\n            <div class=\"mbr-text col-12 col-md-8 mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\" data-multiline mbr-article><p><b style=\"font-size: 1.2rem; font-style: italic;\">October 7th: </b><b style=\"font-size: 1.2rem;\">Cathy Shelbourne</b><br></p><p>'The Riddle of the Sands'</p><p><b style><i>November 11th</i>:</b><i style=\"font-weight: bold;\">&nbsp;</i><b>Lucy Bruzzone</b></p><p> 'Penguins, Yachts and&nbsp;<span style=\"font-size: 1.2rem;\">a Post Office&nbsp;</span><span style=\"font-size: 1.2rem;\">in Antarctica'</span></p><p><b style=\"font-style: italic;\">December 9th: </b><b>Members' Evening</b></p><p><b style=\"font-style: italic;\">January 6th: </b><b>Carl Lamb </b></p><p>'Rolex Sydney Hobart Yacht Race 2024:&nbsp;<span style=\"font-size: 1.2rem;\">Teamwork &amp; Training on the Edge'</span></p><p><b style=\"font-style: italic;\">February 10th: </b><b style>Simon Harrison</b></p><p>'Sun, Sea and Sextants'</p><p><b style=\"font-size: 1.2rem; font-style: italic;\">March 10th: </b><span style=\"font-size: 1.2rem;\"><b>Cathy Brown</b></span></p><p><span style=\"font-size: 1.2rem;\">'<i>Attitude</i>’s Summer in Scotland'</span></p><p></p></div>\n        </div>\n    </div>\n</section>",
-          "_anchor": "content1-s",
-          "_isUserblock": true,
-          "_cid": "qPcXF4MiW5",
-          "_sourceTheme": "mobirise4",
-          "_protectedParams": [],
-          "_global": false,
-          "_once": false,
-          "_params": {}
-        },
-        {
           "alias": false,
           "_styles": {
             "padding-top": "(@paddingTop * 15px)",
