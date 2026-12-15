@@ -36,7 +36,7 @@
     "versionPublish": "6.1.12",
     "path": "@PROJECT_PATH@",
     "screenshot": "screenshot.png",
-    "favicon": false,
+    "favicon": "@PROJECT_PATH@/assets/images/favicon-128x120.png",
     "noImageResize": "",
     "siteFonts": [
       {
@@ -46,7 +46,7 @@
       }
     ],
     "imageResize": true,
-    "mbrsiteDomain": "5dt6peymri",
+    "mbrsiteDomain": "kb86mdxuvy",
     "robotsSwitcher": true,
     "sitemapSwitcher": false,
     "sitemapSwitcherAuto": false,
