@@ -32,7 +32,7 @@
       ]
     },
     "versionFirst": "4.6.7",
-    "uniqCompNum": 96,
+    "uniqCompNum": 100,
     "versionPublish": "6.1.12",
     "path": "@PROJECT_PATH@",
     "screenshot": "screenshot.png",
@@ -124,6 +124,42 @@
             "padding-top": "(@paddingTop * 15px)",
             "padding-bottom": "(@paddingBottom * 15px)",
             "background-color": "@bgColor",
+            ".line": {
+              "background-color": "@lineColor",
+              "color": "@lineColor",
+              "align": "center",
+              "height": "2px",
+              "margin": "0 auto"
+            },
+            ".section-text": {
+              "padding": "2rem 0",
+              "text-align": "center"
+            },
+            ".inner-container": {
+              "margin": "0 auto"
+            },
+            "@media (max-width: 768px)": {
+              ".inner-container": {
+                "width": "100% !important"
+              }
+            }
+          },
+          "_name": "content9",
+          "_sourceTheme": "mobirise4",
+          "_customHTML": "<section class=\"mbr-section article content9\" group=\"Article\">\n    \n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" step=\"1\" value=\"0\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" step=\"1\" value=\"0\">\n        <input type=\"range\" inline title=\"Text Width\" name=\"innerWidth\" min=\"50\" max=\"100\" step=\"1\" value=\"100\">\n        <input type=\"range\" inline title=\"Line Width\" name=\"lineLength\" min=\"10\" max=\"100\" step=\"1\" value=\"100\">\n        <input type=\"color\" title=\"Line Color\" name=\"lineColor\" value=\"#232323\">\n        <input type=\"color\" title=\"Background Color\" name=\"bgColor\" value=\"#ffffff\">\n    <!-- End block parameters -->\n    </mbr-parameters> \n\n    <div class=\"container\">\n        <div class=\"inner-container\" mbr-style=\"{'width': innerWidth + '%'}\">\n            <hr class=\"line\" mbr-style=\"{'width': lineLength + '%'}\">\n            <div class=\"section-text align-center mbr-fonts-style\" mbr-theme-style=\"display-5\" data-app-selector=\".section-text\" mbr-text><b style><a href=\"page2.html\" class=\"text-primary\">Meetings in t</a></b><b style><a href=\"page2.html\" class=\"text-primary\">he 2026-2027 season</a></b><br><a href=\"page2.html#content8-z\" class=\"text-primary\" style=\"font-style: italic;\">(click here for full details)</a></div>\n            <hr class=\"line\" mbr-style=\"{'width': lineLength + '%'}\">\n        </div>\n        </div>\n</section>",
+          "_anchor": "content9-2q",
+          "_isUserblock": true,
+          "_cid": "vDQFigLXCn",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "_styles": {
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "background-color": "@bgColor",
             ".mbr-text, blockquote": {
               "color": "#767676"
             },
@@ -138,11 +174,41 @@
             }
           },
           "_name": "content1",
-          "_customHTML": "<section class=\"mbr-section article content1\">\n    \n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input type=\"color\" title=\"Background Color\" name=\"bgColor\" value=\"#ffffff\">\n    <!-- End block parameters -->\n    </mbr-parameters> \n\n    <div class=\"container\">\n        <div class=\"media-container-row\">\n            <div class=\"mbr-text col-12 col-md-8 mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\" data-multiline mbr-article><p><span style=\"font-size: 1.2rem;\"><span style=\"font-size: 1.2rem;\"><b><i><a href=\"page2.html\" class=\"text-primary\" target=\"_blank\">Meetings in the 2026-2027 season</a></i></b></span></span></p><p><b style=\"font-style: italic;\">October 7th: </b><b>Cathy Shelbourne </b></p><p>'The Riddle of the Sands'</p><p><b style><i>November 11th</i>:</b><i style=\"font-weight: bold;\">&nbsp;</i><b>Lucy Bruzzone</b></p><p> 'Penguins, Yachts and&nbsp;<span style=\"font-size: 1.2rem;\">a Post Office&nbsp;</span><span style=\"font-size: 1.2rem;\">in Antarctica'</span></p><p><b style=\"font-style: italic;\">December 9th: </b><b>Members' Evening</b></p><p><b style=\"font-style: italic;\">January 6th: </b><b>Carl Lamb </b></p><p>'Rolex Sydney Hobart Yacht Race 2024:&nbsp;<span style=\"font-size: 1.2rem;\">Teamwork &amp; Training on the Edge'</span></p><p><b style=\"font-style: italic;\">February 10th: Simon Harrison</b></p><p>'Sun, Sea and Sextants'</p><p><b style=\"font-size: 1.2rem; font-style: italic;\">March 10th: </b><span style=\"font-size: 1.2rem;\"><b>Cathy Brown</b></span></p><p><span style=\"font-size: 1.2rem;\">'<i>Attitude</i>’s Summer in Scotland'</span></p><p></p></div>\n        </div>\n    </div>\n</section>",
+          "_customHTML": "<section class=\"mbr-section article content1\">\n    \n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input type=\"color\" title=\"Background Color\" name=\"bgColor\" value=\"#ffffff\">\n    <!-- End block parameters -->\n    </mbr-parameters> \n\n    <div class=\"container\">\n        <div class=\"media-container-row\">\n            <div class=\"mbr-text col-12 col-md-8 mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\" data-multiline mbr-article><p><b style=\"font-size: 1.2rem; font-style: italic;\">October 7th: </b><b style=\"font-size: 1.2rem;\">Cathy Shelbourne</b><br></p><p>'The Riddle of the Sands'</p><p><b style><i>November 11th</i>:</b><i style=\"font-weight: bold;\">&nbsp;</i><b>Lucy Bruzzone</b></p><p> 'Penguins, Yachts and&nbsp;<span style=\"font-size: 1.2rem;\">a Post Office&nbsp;</span><span style=\"font-size: 1.2rem;\">in Antarctica'</span></p><p><b style=\"font-style: italic;\">December 9th: </b><b>Members' Evening</b></p><p><b style=\"font-style: italic;\">January 6th: </b><b>Carl Lamb </b></p><p>'Rolex Sydney Hobart Yacht Race 2024:&nbsp;<span style=\"font-size: 1.2rem;\">Teamwork &amp; Training on the Edge'</span></p><p><b style=\"font-style: italic;\">February 10th: </b><b style>Simon Harrison</b></p><p>'Sun, Sea and Sextants'</p><p><b style=\"font-size: 1.2rem; font-style: italic;\">March 10th: </b><span style=\"font-size: 1.2rem;\"><b>Cathy Brown</b></span></p><p><span style=\"font-size: 1.2rem;\">'<i>Attitude</i>’s Summer in Scotland'</span></p><p></p></div>\n        </div>\n    </div>\n</section>",
           "_anchor": "content1-s",
           "_isUserblock": true,
           "_cid": "qPcXF4MiW5",
           "_sourceTheme": "mobirise4",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "background-color": "@bgColor",
+            ".mbr-text, blockquote": {
+              "color": "#767676"
+            },
+            ".mbr-text": {
+              "text-align": "center"
+            },
+            ".mbr-text DIV": {
+              "color": "#767676"
+            },
+            ".mbr-text P": {
+              "text-align": "center"
+            }
+          },
+          "_name": "content1",
+          "_customHTML": "<section class=\"mbr-section article content1\">\n    \n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input type=\"color\" title=\"Background Color\" name=\"bgColor\" value=\"#ffffff\">\n    <!-- End block parameters -->\n    </mbr-parameters> \n\n    <div class=\"container\">\n        <div class=\"media-container-row\">\n            <div class=\"mbr-text col-12 col-md-8 mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\" data-multiline mbr-article><p><b style=\"font-size: 1.2rem; font-style: italic;\">October 7th: </b><b style=\"font-size: 1.2rem;\">Cathy Shelbourne</b><br></p><p>'The Riddle of the Sands'</p><p><b style><i>November 11th</i>:</b><i style=\"font-weight: bold;\">&nbsp;</i><b>Lucy Bruzzone</b></p><p> 'Penguins, Yachts and&nbsp;<span style=\"font-size: 1.2rem;\">a Post Office&nbsp;</span><span style=\"font-size: 1.2rem;\">in Antarctica'</span></p><p><b style=\"font-style: italic;\">December 9th: </b><b>Members' Evening</b></p><p><b style=\"font-style: italic;\">January 6th: </b><b>Carl Lamb </b></p><p>'Rolex Sydney Hobart Yacht Race 2024:&nbsp;<span style=\"font-size: 1.2rem;\">Teamwork &amp; Training on the Edge'</span></p><p><b style=\"font-style: italic;\">February 10th: </b><b style>Simon Harrison</b></p><p>'Sun, Sea and Sextants'</p><p><b style=\"font-size: 1.2rem; font-style: italic;\">March 10th: </b><span style=\"font-size: 1.2rem;\"><b>Cathy Brown</b></span></p><p><span style=\"font-size: 1.2rem;\">'<i>Attitude</i>’s Summer in Scotland'</span></p><p></p></div>\n        </div>\n    </div>\n</section>",
+          "_isUserblock": true,
+          "_sourceTheme": "mobirise4",
+          "_anchor": "content1-2r",
+          "_cid": "vDQIAUPvIF",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
